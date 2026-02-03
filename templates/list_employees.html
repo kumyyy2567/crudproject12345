@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border = "30" style = "border-collapse: collapse;
+    width: 100%;
+    color: #588c7e;
+    font-family: monospace;
+    font-size: 25px;
+    text-align: left;"
+    >
+<tr>
+    <td>empno</td>
+    <td>empname</td>
+    <td>salary</td>
+    
+    <td>Delete</td>
+    <td>Update</td>
+    
+</tr>
+{% for  i  in  data %}
+<tr>
+    <td>{{i.empno}}</td>
+    <td>{{i.ename}}</td>
+    <td>{{i.salary}}</td>
+    
+    <td><a href = "/delete/{{i.empno}}">Delete</a></td>
+    <td><a href = "/update/{{i.empno}}">Update</a></td>
+   
+
+</tr>
+{% endfor %}
+    </table>
+    <a href = "/empadd/">ADD</a>
+
+</body>
+</html>

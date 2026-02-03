@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <table>
+        <form method = "post" >
+        {% csrf_token %}
+<tr>
+    <td>
+        Employeeno
+    </td>
+    <td><input type="text" name = "empno"></td>
+
+</tr>
+<tr>
+    <td>
+        EmployeeName
+    </td>
+    <td>
+     <input type="text" name = "ename">
+    </td>
+</tr>
+    <tr>
+        <td>salary</td>
+        <td> <input type="text" name = "salary"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+<tr>
+    <td>
+        <input type="submit" value = "add">
+        <input type="reset" value = "reset">
+    </td>
+</tr>
+</form>
+    </table>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
